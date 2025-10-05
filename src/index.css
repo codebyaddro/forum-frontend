@@ -1,0 +1,81 @@
+/* Custom simple horizontal scrollbar for filter bar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+.scrollbar-thumb-gray-300::-webkit-scrollbar {
+  height: 6px;
+}
+.scrollbar-thumb-gray-300::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+.scrollbar-track-gray-100::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap'); */
+
+
+.ql-editor{
+  min-height: 150px;
+}
+.ql-image{
+  display: none !important;
+}
+
+
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+ */
+/* body{
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+ */
+ /* Only print the CV preview panel */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .cv-print-area, .cv-print-area * {
+    visibility: visible !important;
+  }
+  .cv-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    box-shadow: none !important;
+  }
+  .cv-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
