@@ -200,7 +200,7 @@ const Home = () => {
           duration: 2,
         }}
         className="flex justify-center items-center overflow-hidden  bg-gray-100 after:a">
-        <div className="slide-track flex w-[3500px] animate-scroll">
+        <div className="slide-track flex w-[3500px] animate-scroll hover:animate-[paused]">
           {images.map((src, index) => (
             <div key={index} className="slide w-[175px] h-24 flex-shrink-0">
               <img src={src} alt="" className="w-full h-full object-contain" />

@@ -28,7 +28,7 @@ import TermsOfService from "./Pages/TermsOfService";
 
 import 'primereact/resources/themes/saga-blue/theme.css';
 import 'primereact/resources/primereact.min.css';
-import ModeratorDashboard from "./moderator/moderator";
+import ModeratorDashboard from "./moderator/Moderator";
 // import 'primeicons/primeicons.css';
 // import 'primeflex/primeflex.css';
 

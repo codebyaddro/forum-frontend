@@ -181,8 +181,8 @@ const ChatInterface = () => {
                 </div>
 
                 {/* Message Input */}
-                <div className="p-4 border-t border-gray-200">
-                  <form onSubmit={handleSendMessage} className="flex items-end space-x-3">
+                <div className="px-4 pt-4 pb-2 border-t border-gray-200">
+                  <form onSubmit={handleSendMessage} className="flex items-center space-x-3">
                     <div className="flex-1">
                       <div className="relative">
                         <textarea
@@ -218,7 +218,7 @@ const ChatInterface = () => {
                     <button
                       type="submit"
                       disabled={!message.trim()}
-                      className="p-3 bg-blue-600 text-white rounded-full hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                      className="p-3 -mt-1 bg-blue-600 text-white rounded-full hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
                     >
                       <Send className="h-4 w-4" />
                     </button>
