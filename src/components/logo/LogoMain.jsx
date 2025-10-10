@@ -7,7 +7,7 @@ export default function LogoMain() {
   const theme = useTheme();
   return (
     <>
-     <h1 className='text-2xl font-bold'> INSPIRED IT</h1>
+     <h1 className='text-2xl font-bold'> Edunika</h1>
     </>
   );
 }
