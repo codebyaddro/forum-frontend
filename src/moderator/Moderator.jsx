@@ -1074,6 +1074,7 @@ const ModeratorDashboard = () => {
 
       {/* Add Book Modal */}
       <AddBookModal />
+      
     </div>
   );
 };
