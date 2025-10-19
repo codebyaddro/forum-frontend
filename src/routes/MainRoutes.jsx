@@ -55,9 +55,9 @@ if (user?.role === 'Staff') {
 const MainRoutes = {
   path: '/',
   element: (
-    <Privateroute>
+    // <Privateroute>
       <DashboardLayout />
-    </Privateroute>
+    // </Privateroute>
   ),
   children: [
     { path: '/', element: <DashboardDefault /> },
