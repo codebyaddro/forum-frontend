@@ -2,10 +2,17 @@
 import { lazy } from 'react';
 import Loadable from 'components/Loadable';
 import DashboardLayout from 'layout/Dashboard';
-import Privateroute from 'layout/Auth/Privateroute';
-import Accounts from '../pages/Accounts';
+// import Privateroute from '../layout/Auth/Privateroute';
+import Books from '../pages/Books';
 import Alumni from '../pages/Alumni';
 import AlumniDetails from '../pages/AlumniDetails';
+import AdminChat from '../pages/AdminChat';
+import Category from '../pages/Category';
+import ChatBox from '../pages/ChatBox';
+import Post from '../pages/Post';
+import SubCategory from '../pages/SubCategory';
+import UserChat from '../pages/UserChat';
+import UserPanel from '../pages/UserPanel';
 
 // Pages
 const DashboardDefault = Loadable(lazy(() => import('pages/dashboard/default')));
@@ -32,7 +39,7 @@ if (user?.role === 'Staff') {
     { path: 'sprofile/:id', element: <StudentProfile /> },
     { path: 'fees', element: <Fees /> },
     { path: 'alumni', element: <Alumni /> },
-     { path: 'alumniDetails', element: <AlumniDetails /> },
+    { path: 'alumniDetails', element: <AlumniDetails /> },
   ];
 } else {
   // Admin → all pages
@@ -46,7 +53,14 @@ if (user?.role === 'Staff') {
     { path: 'courseName', element: <CourseName /> },
     { path: 'userDetails', element: <UserDetails /> },
     { path: 'support', element: <Support /> },
-    { path: 'accounts', element: <Accounts /> },
+    { path: 'books', element: <Books /> },
+    { path: 'category', element: <Category /> },
+    { path: 'chatbox', element: <ChatBox /> },
+    { path: 'post', element: <Post /> },
+    { path: 'subcategory', element: <SubCategory /> },
+    { path: 'adminchat', element: <AdminChat /> },
+    { path: 'userchat', element: <UserChat /> },
+    { path: 'userpanel', element: <UserPanel /> },
     { path: 'alumni', element: <Alumni /> },
     { path: 'alumniDetails', element: <AlumniDetails /> },
   ];
